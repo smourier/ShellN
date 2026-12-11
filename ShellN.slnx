@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ShellN.Extensions/ShellN.Extensions.csproj" />
+  <Project Path="ShellN.InteropBuilder.Cli/ShellN.InteropBuilder.Cli.csproj" />
+  <Project Path="ShellN/ShellN.csproj" />
+  <Project Path="Win32InteropBuilder/Win32InteropBuilder/Win32InteropBuilder.csproj" />
+</Solution>
