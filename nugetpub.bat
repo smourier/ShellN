@@ -1,0 +1,1 @@
+gh workflow run publish.yml --repo smourier/ShellN -f publish=true
