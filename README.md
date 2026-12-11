@@ -19,19 +19,3 @@ and virtual locations like This PC:
 * watch the shell for changes with ChangeNotifier.
 
 [ShellBat](https://github.com/smourier/ShellBat) is the application these were written for, and it uses them as packages.
-
-# 🏗️ Build From Source
-
-1. Clone the repository with submodules.
-   The ShellN.InteropBuilder.Cli and Win32InteropBuilder (submodule) projects generate the ShellN code and rarely change,
-   a normal build needs neither of them.
-2. Open the solution in **Visual Studio 2026**.
-3. Restore NuGet packages.
-4. Build.
-
-The packages go to nuget.org from the `publish` workflow, which asks nuget.org for a key that lasts an hour
-instead of carrying one, so no key is stored anywhere.
-
-# 📜 License
-
-MIT, see [LICENSE](LICENSE).
