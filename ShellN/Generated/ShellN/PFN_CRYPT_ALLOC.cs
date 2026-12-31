@@ -2,4 +2,4 @@
 namespace ShellN;
 
 [UnmanagedFunctionPointer(CallingConvention.Winapi)]
-public delegate void PFN_CRYPT_ALLOC(nuint cbSize);
+public delegate nint PFN_CRYPT_ALLOC(nuint cbSize);

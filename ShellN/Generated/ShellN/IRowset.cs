@@ -14,7 +14,7 @@ public partial interface IRowset
     
     [PreserveSig]
     [return: MarshalAs(UnmanagedType.Error)]
-    HRESULT GetNextRows(nuint hReserved, nint lRowsOffset, nint cRows, out nuint pcRowsObtained, out nint prghRows);
+    HRESULT GetNextRows(nuint hReserved, nint lRowsOffset, nint cRows, out nuint pcRowsObtained, out nint /* nuint** */ prghRows);
     
     [PreserveSig]
     [return: MarshalAs(UnmanagedType.Error)]
