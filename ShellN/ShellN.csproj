@@ -16,7 +16,7 @@
 		<InformationalVersion>1.2.3</InformationalVersion>
 		<SourceRevisionId>$([System.DateTime]::UtcNow.ToString("yyyyMMddHH"))</SourceRevisionId>
 		<Authors>Simon Mourier</Authors>
-		<Copyright>Copyright (c) 2025-2026 Simon Mourier</Copyright>
+		<Copyright>Copyright (c) 2025-2027 Simon Mourier</Copyright>
 		<Description>AOT compatible, low level .NET bindings for the Windows Shell (COM interfaces, PIDLs, related Win32 APIs), built on DirectN. The friendly, object oriented API is in ShellN.Extensions.</Description>
 		<PackageId>ShellN</PackageId>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>

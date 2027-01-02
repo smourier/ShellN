@@ -16,7 +16,7 @@
 		<InformationalVersion>1.2.3</InformationalVersion>
 		<SourceRevisionId>$([System.DateTime]::UtcNow.ToString("yyyyMMddHH"))</SourceRevisionId>
 		<Authors>Simon Mourier</Authors>
-		<Copyright>Copyright (c) 2025-2026 Simon Mourier</Copyright>
+		<Copyright>Copyright (c) 2025-2027 Simon Mourier</Copyright>
 		<Description>A friendly, AOT compatible thin managed layer over some of the Windows Shell namespace APIs, on top of ShellN. Browse and operate the shell as objects with ShellItem, ShellFolder and KnownFolder, invoke the real context menu, read property stores, and watch for shell changes.</Description>
 		<PackageId>ShellN.Extensions</PackageId>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
